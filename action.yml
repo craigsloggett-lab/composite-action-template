@@ -4,7 +4,7 @@ description: A composite action that ...
 
 inputs:
   my-input:
-    description: This is my input, there is no other input like it.
+    description: The input this composite action accepts.
     required: false
     default: The default description.
 
