@@ -32,7 +32,7 @@ jobs:
 
 | Input      | Required | Default                    | Description                                        |
 | ---------- | -------- | -------------------------- | -------------------------------------------------- |
-| `my-input` | No       | `The default description.` | This is my input, there is no other input like it. |
+| `my-input` | No       | `The default description.` | The input this composite action accepts.           |
 
 ## Outputs
 
