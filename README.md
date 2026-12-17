@@ -2,7 +2,9 @@
 
 A GitHub repository template for creating a new Composite Action.
 
-> Composite actions allow you to collect a series of workflow job steps into a single action which you can then run as a single job step in multiple workflows.
+> Composite actions allow you to collect a series of workflow job steps into a
+> single action which you can then run as a single job step in multiple
+> workflows.
 
 ## Usage
 
@@ -26,13 +28,13 @@ jobs:
         uses: craigsloggett-lab/my-composite-action@v1
 ```
 
-### Inputs
+## Inputs
 
-| Input            | Required? | Default                    | Description                                        |
-| ---------------- | --------- | -------------------------- | -------------------------------------------------- |
-| `my-input`       | `false`   | `The default description.` | This is my input, there is no other input like it. |
+| Input      | Required | Default                    | Description                                        |
+| ---------- | -------- | -------------------------- | -------------------------------------------------- |
+| `my-input` | No       | `The default description.` | This is my input, there is no other input like it. |
 
-### Outputs
+## Outputs
 
 | Output      | Description                                |
 | ----------- | ------------------------------------------ |
